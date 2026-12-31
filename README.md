@@ -1,0 +1,2 @@
+# asmigupta022-hub-Neuron-Model-Fitting-from-Voltage-Traces
+Cell B reacts more strongly than cell A. Both start firing at 150 pA,but at 200 pA cell B fires 36 spikes v/s 7 for cell A,with a slope.Cell A's linear fit (R² = 0.89) is slightly better than cell B's (R² = 0.84),though both fit poorly at low currents by predicting -Ve spikes. Sweep 12 of cell B was excluded as it didn't return to resting voltage.
